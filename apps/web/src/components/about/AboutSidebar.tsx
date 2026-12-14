@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { FaFacebookF, FaLinkedinIn, FaInstagram, FaXTwitter } from 'react-icons/fa6';
-import { Compass, Users, Target, ArrowUpRight, Megaphone, Mail } from 'lucide-react';
+import { Building2, FileText, ShieldCheck, ArrowUpRight, Megaphone, Mail } from 'lucide-react';
 
 const AboutSidebar = () => {
   return (
@@ -10,51 +10,51 @@ const AboutSidebar = () => {
 
         {/* Header */}
         <div className="flex flex-col gap-2">
-          <h3 className="text-xl font-bold text-white tracking-wide">
-            At a Glance
+          <h3 className="text-xl font-bold text-white tracking-wide font-newsreader">
+            Company Details
           </h3>
           <p className="text-white/70 text-xs md:text-sm">
-            UAE-focused digital business news and media platform.
+            UAE &amp; global digital business publishing portal.
           </p>
         </div>
 
         {/* Platform Facts */}
         <div className="flex flex-col gap-5">
-          {/* Item 1 */}
+          {/* Parent Company */}
           <div className="flex items-start gap-3.5">
             <div className="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5 text-[#fbbf24]">
-              <Compass size={18} />
+              <Building2 size={18} />
             </div>
             <div className="flex flex-col">
-              <span className="text-white/60 text-xs font-semibold uppercase tracking-wider">Market Focus</span>
+              <span className="text-white/60 text-xs font-semibold uppercase tracking-wider">Parent Company</span>
               <span className="text-sm font-medium leading-snug">
-                United Arab Emirates & GCC
+                BeFirst Media and Publishing FZE
               </span>
             </div>
           </div>
 
-          {/* Item 2 */}
+          {/* Type of Business */}
           <div className="flex items-start gap-3.5">
             <div className="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5 text-red-400">
-              <Users size={18} />
+              <FileText size={18} />
             </div>
             <div className="flex flex-col">
-              <span className="text-white/60 text-xs font-semibold uppercase tracking-wider">Target Readership</span>
+              <span className="text-white/60 text-xs font-semibold uppercase tracking-wider">Type of Business</span>
               <span className="text-sm font-medium leading-snug">
-                Entrepreneurs, C-Suite, Investors & Decision-Makers
+                Online Business Articles and Publishing
               </span>
             </div>
           </div>
 
-          {/* Item 3 */}
+          {/* Licence */}
           <div className="flex items-start gap-3.5">
             <div className="w-9 h-9 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5 text-amber-300">
-              <Target size={18} />
+              <ShieldCheck size={18} />
             </div>
             <div className="flex flex-col">
-              <span className="text-white/60 text-xs font-semibold uppercase tracking-wider">Editorial Coverage</span>
+              <span className="text-white/60 text-xs font-semibold uppercase tracking-wider">Licence</span>
               <span className="text-sm font-medium leading-snug">
-                Policy, Real Estate, Tech, Finance, Energy & Leadership
+                Sharjah Publishing City, UAE
               </span>
             </div>
           </div>

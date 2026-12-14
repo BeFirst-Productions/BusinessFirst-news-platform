@@ -21,11 +21,11 @@ export default function ContactPage() {
 
       {/* Main Section */}
       <SectionContainer className="bg-white ">
-        <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start lg:items-center w-full">
-          {/* Left Column: Heading and Text */}
+        <div className="flex flex-col lg:flex-row gap-12 lg:gap-14 items-start w-full">
+          {/* Left Column: Heading, Intro & Help Categories */}
           <ContactNewsroom />
 
-          {/* Right Column: Social Media Card */}
+          {/* Right Column: Office Address & Social Media Card */}
           <ContactSocials />
         </div>
 
