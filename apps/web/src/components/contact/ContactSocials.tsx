@@ -1,16 +1,16 @@
 import React from 'react';
 import { FaFacebookF, FaLinkedinIn, FaInstagram, FaXTwitter } from 'react-icons/fa6';
-import { MapPin, Phone, Mail } from 'lucide-react';
+import { MapPin, Mail, ShieldCheck } from 'lucide-react';
 
 const ContactSocials = () => {
   return (
-    <div className="w-full lg:w-[35%] shrink-0">
-      <div className="bg-[#24214c] rounded-[24px] p-8 flex flex-col gap-8 shadow-xl text-white">
+    <div className="w-full lg:w-[38%] shrink-0">
+      <div className="bg-[#24214c] rounded-[24px] p-8 flex flex-col gap-6 shadow-xl text-white">
 
-        {/* Contact Info Header */}
-        <div className="flex flex-col gap-2">
-          <h3 className="text-xl font-bold text-white tracking-wide">
-            Contact Information
+        {/* Office Address Header */}
+        <div className="flex flex-col gap-1.5">
+          <h3 className="text-xl font-bold text-white tracking-wide font-newsreader">
+            Our Office Address
           </h3>
           <p className="text-white/70 text-xs md:text-sm">
             Reach out to us directly through any of the channels below.
@@ -18,39 +18,48 @@ const ContactSocials = () => {
         </div>
 
         {/* Info Items List */}
-        <div className="flex flex-col gap-6">
+        <div className="flex flex-col gap-5">
           {/* Address */}
-          {/* <div className="flex items-start gap-4">
+          <div className="flex items-start gap-4">
             <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
-              <MapPin size={20} className="text-white" />
+              <MapPin size={20} className="text-[#fbbf24]" />
             </div>
             <div className="flex flex-col gap-1">
-              <span className="text-white/60 text-xs font-semibold uppercase tracking-wider">Address</span>
+              <span className="text-white font-bold text-sm md:text-base leading-snug">
+                BusinessFirst
+              </span>
+              <span className="text-white/80 text-xs md:text-sm font-medium leading-relaxed">
+                A Product of BeFirst Media and Publishing FZE
+              </span>
+              <address className="not-italic text-white/85 text-xs md:text-sm leading-relaxed mt-0.5">
+                M02-12, Arzoo Building,<br />
+                Near Al Twar Centre, Al Qusais,<br />
+                Dubai, United Arab Emirates.
+              </address>
+            </div>
+          </div>
+
+          {/* License Authority */}
+          <div className="flex items-start gap-4">
+            <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
+              <ShieldCheck size={20} className="text-white" />
+            </div>
+            <div className="flex flex-col gap-0.5">
+              <span className="text-white/60 text-xs font-semibold uppercase tracking-wider">
+                License Authority
+              </span>
               <span className="text-sm font-medium leading-relaxed">
-                Office 402, Floor 4, Media One Tower, Dubai Media City, Dubai, UAE
+                Sharjah Publishing City, UAE
               </span>
             </div>
-          </div> */}
-
-          {/* Phone Number */}
-          {/* <div className="flex items-start gap-4">
-            <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
-              <Phone size={20} className="text-white" />
-            </div>
-            <div className="flex flex-col gap-1">
-              <span className="text-white/60 text-xs font-semibold uppercase tracking-wider">Phone</span>
-              <a href="tel:+971588984455" className="text-sm font-medium hover:text-[#fbbf24] transition-colors">
-                +971 58 898 4455
-              </a>
-            </div>
-          </div> */}
+          </div>
 
           {/* Email */}
           <div className="flex items-start gap-4">
             <div className="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 mt-0.5">
               <Mail size={20} className="text-white" />
             </div>
-            <div className="flex flex-col gap-1">
+            <div className="flex flex-col gap-0.5">
               <span className="text-white/60 text-xs font-semibold uppercase tracking-wider">Email</span>
               <a href="mailto:info@businessfirstnews.com" className="text-sm font-medium hover:text-[#fbbf24] transition-colors break-all">
                 info@businessfirstnews.com
